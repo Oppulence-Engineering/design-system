@@ -241,7 +241,7 @@
     "jsforce": "3.10.19",
     "mailgun.js": "13.3.0",
     "mongodb": "7.5.0",
-    "mysql2": "3.23.2",
+    "mysql2": "3.25.0",
     "neo4j-driver": "6.2.0",
     "node-quickbooks": "2.0.50",
     "node-zendesk": "6.0.1",
